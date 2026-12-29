@@ -52,7 +52,7 @@ const server = http.createServer(app);
 
 // Basic health check routes
 app.get("/", (req, res) => {
-  res.send("Chat server is running...");
+  res.send("Just Meet chat server is running...");
 });
 
 app.get("/health", (req, res) => {

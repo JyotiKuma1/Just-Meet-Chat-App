@@ -1,4 +1,4 @@
-# Real-Time Chat Application using MERN Stack
+# Just Meet — Real-Time Channel Chat Application
 
 A full-stack real-time multi-channel chat application featuring email/password authentication, JWT sessions, user profile onboarding, personal channel creation with unique join keys, and persistent MongoDB chat history.
 
@@ -46,9 +46,12 @@ project-root/
 │   ├── server.js
 │   └── package.json
 ├── frontend/
+│   ├── public/
+│   │   └── logo.svg
 │   ├── src/
 │   │   ├── components/
 │   │   │   ├── AuthScreen.jsx
+│   │   │   ├── BrandLogo.jsx
 │   │   │   ├── ChannelLobby.jsx
 │   │   │   ├── ChannelSidebar.jsx
 │   │   │   ├── ChatWindow.jsx

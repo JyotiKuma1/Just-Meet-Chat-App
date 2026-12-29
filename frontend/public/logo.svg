@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jm-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="jm-back-bubble" x1="25" y1="13" x2="51" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <!-- App badge background -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#jm-bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Secondary meeting bubble -->
+  <path
+    d="M32 14C25.3726 14 20 18.4772 20 24C20 29.5228 25.3726 34 32 34H42.2L48.2 38.6C49.05 39.25 50.25 38.52 50.06 37.47L49.2 32.7C50.94 30.8 52 27.58 52 24C52 18.4772 46.6274 14 40 14H32Z"
+    fill="url(#jm-back-bubble)"
+  />
+
+  <!-- Primary Just Meet chat bubble -->
+  <path
+    d="M22 22C16.4772 22 12 26.4772 12 32C12 35.18 13.48 38.01 15.8 39.84L14.55 46.7C14.34 47.82 15.58 48.62 16.52 47.95L22.4 43.75C23.24 43.91 24.11 44 25 44H33C38.5228 44 43 39.5228 43 34V32C43 26.4772 38.5228 22 33 22H22Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Chat presence dots -->
+  <circle cx="21.5" cy="33" r="2.3" fill="#2563EB" />
+  <circle cx="28" cy="33" r="2.3" fill="#0284C7" />
+  <circle cx="34.5" cy="33" r="2.3" fill="#06B6D4" />
+</svg>

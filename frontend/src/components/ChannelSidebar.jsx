@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { joinChannelByKey, searchChannels } from '../api';
+import BrandLogo from './BrandLogo';
 import CreateChannelForm from './CreateChannelForm';
 import { UserAvatar } from './UserAvatar';
 
@@ -82,12 +83,7 @@ const ChannelSidebar = ({
       >
         {/* Sidebar Header */}
         <div className="p-4 border-b border-slate-800 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="w-7 h-7 rounded-md bg-blue-600 text-white font-bold flex items-center justify-center text-sm">
-              #
-            </span>
-            <span className="font-semibold text-white">Your Channels</span>
-          </div>
+          <BrandLogo size="sm" showText dark />
           <button
             type="button"
             onClick={onBackToLobby}

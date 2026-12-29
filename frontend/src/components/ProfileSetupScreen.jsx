@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { updateProfile } from '../api';
+import BrandLogo from './BrandLogo';
 import { UserAvatar } from './UserAvatar';
 
 const ProfileSetupScreen = ({
@@ -47,6 +48,9 @@ const ProfileSetupScreen = ({
   return (
     <div className="min-h-screen w-screen flex items-center justify-center bg-slate-100 p-4">
       <div className="bg-white rounded-xl shadow-md border border-slate-200 w-full max-w-md p-8">
+        <div className="flex justify-center mb-4">
+          <BrandLogo size="md" showText />
+        </div>
         <div className="flex items-center justify-center gap-2 text-[11px] font-medium text-slate-400 mb-6">
           <span className="text-emerald-600 font-semibold">1. Sign In</span>
           <span>→</span>

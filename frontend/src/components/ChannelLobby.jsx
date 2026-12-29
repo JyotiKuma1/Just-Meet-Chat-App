@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { joinChannelByKey, searchChannels } from '../api';
+import BrandLogo from './BrandLogo';
 import CopyKeyBadge from './CopyKeyBadge';
 import CreateChannelForm from './CreateChannelForm';
 import { UserAvatar } from './UserAvatar';
@@ -73,11 +74,8 @@ const ChannelLobby = ({ user, token, onSelectChannel, onEditProfile, onSignOut }
     <div className="min-h-screen w-screen bg-slate-100 flex flex-col">
       {/* Top Bar */}
       <header className="bg-white border-b border-slate-200 px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-blue-600 text-white font-bold flex items-center justify-center">
-            #
-          </div>
-          <span className="font-semibold text-slate-900 text-lg">Chat App</span>
+        <div className="flex items-center gap-3">
+          <BrandLogo size="md" showText />
           <span className="hidden md:inline-flex items-center rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-medium text-emerald-700">
             JWT Session Active
           </span>
